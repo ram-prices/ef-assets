@@ -1,8 +1,9 @@
 {
  "attribution": {
-  "source": "the game files (a local EndfieldDataDump)",
-  "local": true,
-  "fetched": "2026-11-25",
+  "source": "EndfieldData",
+  "url": "https://git.escartem.moe/Endfield/EndfieldData",
+  "dumper": "https://git.escartem.moe/Escartem/EndfieldDataDumper",
+  "fetched": "2026-11-30",
   "note": "Game text © Gryphline / Hypergryph"
  },
  "groups": [
@@ -187,10 +188,10 @@
       "c37m1",
       "c37m2",
       "c37m3",
-      "c6m1",
       "c40m1",
       "c40m2",
-      "c40m3"
+      "c40m3",
+      "c6m1"
      ]
     },
     {
@@ -967,11 +968,6 @@
    "lines": 292,
    "scenes": 26
   },
-  "c6m1": {
-   "name": "Lone Wolf",
-   "lines": 245,
-   "scenes": 31
-  },
   "c40m1": {
    "name": "Waffles to the Rescue: Encounter",
    "lines": 107,
@@ -986,6 +982,11 @@
    "name": "Waffles to the Rescue: Return",
    "lines": 169,
    "scenes": 15
+  },
+  "c6m1": {
+   "name": "Lone Wolf",
+   "lines": 245,
+   "scenes": 31
   },
   "sm1l1m7": {
    "name": "Base Revisited",
@@ -1887,25 +1888,24 @@
   "Runners' Steeplechase": [
    "a1m15"
   ],
-  "Monumental Etching: Corrupting Surge": [
-   "a1m4"
+  "Survival Training": [
+   "a1m2"
   ],
-  "Snapshot: Etchings of Our Cosmic Dreams": [
-   "a1m10"
+  "Trial of the Bow": [
+   "gm02m29"
+  ],
+  "AIC Support: Chubby Lung Attacks": [
+   "a1m16d1",
+   "a1m16d2",
+   "a1m16d3"
+  ],
+  "Contingency Contract: Indigo Experimental Operation": [
+   "a1m21"
   ],
   "Array Building: Mend the Old Gash": [
    "f1m31d1",
    "f1m31d2",
    "f1m31d3"
-  ],
-  "Monumental Etching: Old Wounds": [
-   "a1m4"
-  ],
-  "Carly's Verdant Anthology": [
-   "a1m18"
-  ],
-  "HEAT RAGE! MEGA ARENA!": [
-   "a1m11"
   ],
   "Contingency Contract: Re-Ignition Experimental Operation": [
    "a1m14"
@@ -1913,54 +1913,11 @@
   "Arena of Games": [
    "a1m19"
   ],
-  "Carly's Fairytale of the Valley": [
-   "a1m3"
-  ],
-  "Monumental Etching: Scorch Mark": [
-   "a1m4"
-  ],
-  "Contingency Contract: Indigo Experimental Operation": [
-   "a1m21"
-  ],
-  "Monumental Etching: Dirge of Grief": [
-   "a1m4"
-  ],
-  "Monumental Etching: Beastly Howl": [
-   "a1m4"
-  ],
-  "Monumental Etching: Shadow Marked": [
-   "a1m4"
-  ],
-  "Monumental Etching: Forest of Maras": [
-   "a1m4"
-  ],
-  "AIC Support: Palm-Top Savior": [
-   "a1m8d1",
-   "a1m8d2",
-   "a1m8d3"
-  ],
-  "AIC Support: Chubby Lung Attacks": [
-   "a1m16d1",
-   "a1m16d2",
-   "a1m16d3"
-  ],
-  "Carly's Fairytale of Wuling": [
-   "a1m7"
-  ],
-  "Echoes of War": [
-   "db01m10"
-  ],
   "The Rooted Realm": [
    "a1m13"
   ],
-  "Trial Algorithmics": [
-   "gm02m16"
-  ],
-  "Supply: Exploration Day": [
-   "a1m5"
-  ],
-  "Supply: Wuling Super Chef": [
-   "a1m9"
+  "Monumental Etching: Old Wounds": [
+   "a1m4"
   ],
   "Yuanyuan's Blazing Stoves": [
    "f1m36"
@@ -1974,11 +1931,55 @@
    "a1m6d6",
    "a1m6d7"
   ],
-  "Trial of the Bow": [
-   "gm02m29"
+  "Snapshot: Etchings of Our Cosmic Dreams": [
+   "a1m10"
   ],
-  "Survival Training": [
-   "a1m2"
+  "Supply: Exploration Day": [
+   "a1m5"
+  ],
+  "Trial Algorithmics": [
+   "gm02m16"
+  ],
+  "Supply: Wuling Super Chef": [
+   "a1m9"
+  ],
+  "Carly's Verdant Anthology": [
+   "a1m18"
+  ],
+  "Monumental Etching: Forest of Maras": [
+   "a1m4"
+  ],
+  "Monumental Etching: Shadow Marked": [
+   "a1m4"
+  ],
+  "Monumental Etching: Beastly Howl": [
+   "a1m4"
+  ],
+  "Monumental Etching: Dirge of Grief": [
+   "a1m4"
+  ],
+  "Monumental Etching: Corrupting Surge": [
+   "a1m4"
+  ],
+  "Carly's Fairytale of the Valley": [
+   "a1m3"
+  ],
+  "Monumental Etching: Scorch Mark": [
+   "a1m4"
+  ],
+  "HEAT RAGE! MEGA ARENA!": [
+   "a1m11"
+  ],
+  "Carly's Fairytale of Wuling": [
+   "a1m7"
+  ],
+  "Echoes of War": [
+   "db01m10"
+  ],
+  "AIC Support: Palm-Top Savior": [
+   "a1m8d1",
+   "a1m8d2",
+   "a1m8d3"
   ]
  }
 }

@@ -5,9 +5,9 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
   "note": "Derived from the Arknights: Endfield Wiki (endfield.wiki.gg) by its contributors. This data is shared under the same license.",
-  "fetched": "2026-11-25"
+  "fetched": "2026-11-30"
  },
- "fetched": "2026-11-25",
+ "fetched": "2026-11-30",
  "events": {
   "1": {
    "name": "Gently Flows Qingbo",
@@ -9901,7 +9901,8 @@
     "Medal: In the Cryptics of the Valley",
     "Medal: Delver of the Grottoes",
     "Medal: Artful Realm of Six Cardinals",
-    "Medal: Fade Beyond the Painting"
+    "Medal: Fade Beyond the Painting",
+    "Medal: Shroom City"
    ],
    "partial": true,
    "totals": {},
@@ -10540,9 +10541,229 @@
     "asia": "2027-01-06T22:00:00Z",
     "americas": "2027-01-06T22:00:00Z"
    },
-   "partial": true,
-   "totals": {},
-   "groups": []
+   "permanent": true,
+   "limitedRewards": true,
+   "totals": {
+    "T-Creds": 120000,
+    "Oroberyl": 640,
+    "Protohedron": 45,
+    "Protoset": 30,
+    "Advanced Cognitive Carrier": 15,
+    "Arms INSP Set": 10,
+    "Advanced Progression Selection Crate II": 6,
+    "Mark of Perseverance": 3
+   },
+   "groups": [
+    {
+     "title": "Construction Task",
+     "rows": [
+      {
+       "label": "Supplies Production I: Use the L-Array to infuse 1000 items with \"L\" properties",
+       "rewards": [
+        [
+         "Oroberyl",
+         60
+        ],
+        [
+         "Advanced Cognitive Carrier",
+         5
+        ],
+        [
+         "T-Creds",
+         10000
+        ]
+       ]
+      },
+      {
+       "label": "Supplies Production II: Use the T-Array to infuse 1000 items with \"T\" properties",
+       "rewards": [
+        [
+         "Oroberyl",
+         60
+        ],
+        [
+         "Protoset",
+         10
+        ],
+        [
+         "T-Creds",
+         10000
+        ]
+       ]
+      },
+      {
+       "label": "Supplies Production III: Use the E-Array to infuse 1000 items with \"E\" properties",
+       "rewards": [
+        [
+         "Oroberyl",
+         60
+        ],
+        [
+         "Protohedron",
+         15
+        ],
+        [
+         "T-Creds",
+         10000
+        ]
+       ]
+      },
+      {
+       "label": "Supplies Production IV: Produce with the Forge of Equilibrium's Heavy Xiranite formula 500 times",
+       "rewards": [
+        [
+         "Oroberyl",
+         40
+        ],
+        [
+         "Advanced Progression Selection Crate II",
+         3
+        ],
+        [
+         "T-Creds",
+         10000
+        ]
+       ]
+      },
+      {
+       "label": "Supplies Production V: Produce [Lucidolite] x500",
+       "rewards": [
+        [
+         "Oroberyl",
+         60
+        ],
+        [
+         "Arms INSP Set",
+         10
+        ],
+        [
+         "T-Creds",
+         10000
+        ]
+       ]
+      },
+      {
+       "label": "Array Activation I: Activate 1 [L-Array T4] in the Core AIC Area",
+       "rewards": [
+        [
+         "Oroberyl",
+         60
+        ],
+        [
+         "Advanced Cognitive Carrier",
+         5
+        ],
+        [
+         "T-Creds",
+         10000
+        ]
+       ]
+      },
+      {
+       "label": "Array Activation II: Activate 1 [T-Array T4] in the Core AIC Area",
+       "rewards": [
+        [
+         "Oroberyl",
+         60
+        ],
+        [
+         "Protoset",
+         10
+        ],
+        [
+         "T-Creds",
+         10000
+        ]
+       ]
+      },
+      {
+       "label": "Array Activation III: Activate 1 [E-Array T2] in the Core AIC Area",
+       "rewards": [
+        [
+         "Oroberyl",
+         60
+        ],
+        [
+         "Protohedron",
+         15
+        ],
+        [
+         "T-Creds",
+         10000
+        ]
+       ]
+      },
+      {
+       "label": "Rebuilding Milestone I: Complete Exclusion Zone Rebuilding Phase 1: [Rebuilding: South]",
+       "rewards": [
+        [
+         "Oroberyl",
+         60
+        ],
+        [
+         "Advanced Cognitive Carrier",
+         5
+        ],
+        [
+         "T-Creds",
+         10000
+        ]
+       ]
+      },
+      {
+       "label": "Rebuilding Milestone II: Complete Exclusion Zone Rebuilding Phase 2: [Rebuilding: North]",
+       "rewards": [
+        [
+         "Oroberyl",
+         60
+        ],
+        [
+         "Protoset",
+         10
+        ],
+        [
+         "T-Creds",
+         10000
+        ]
+       ]
+      },
+      {
+       "label": "Rebuilding Milestone III: Complete Exclusion Zone Rebuilding Phase 3: [Array Ignition]",
+       "rewards": [
+        [
+         "Oroberyl",
+         60
+        ],
+        [
+         "Protohedron",
+         15
+        ],
+        [
+         "T-Creds",
+         10000
+        ]
+       ]
+      },
+      {
+       "label": "Rebuilding Milestone IV: Complete 3 Routine Maintenance supplies",
+       "rewards": [
+        [
+         "Mark of Perseverance",
+         3
+        ],
+        [
+         "Advanced Progression Selection Crate II",
+         3
+        ],
+        [
+         "T-Creds",
+         10000
+        ]
+       ]
+      }
+     ]
+    }
+   ]
   },
   "93": {
    "name": "I Dream of Honey Waffles",
@@ -10583,6 +10804,10 @@
    "name": "Roaming Wilderpaw",
    "page": "Roaming Wilderpaw",
    "url": "https://endfield.wiki.gg/wiki/Roaming_Wilderpaw",
+   "end": {
+    "asia": "2027-01-06T22:00:00Z",
+    "americas": "2027-01-06T22:00:00Z"
+   },
    "days": 7,
    "totals": {
     "T-Creds": 10000,
@@ -10711,7 +10936,7 @@
      "title": "Missions & Rewards",
      "rows": [
       {
-       "label": "Complete main mission",
+       "label": "Complete mission &#91;Waffles to the Rescue: Adventure&#93;",
        "rewards": [
         [
          "Oroberyl",
@@ -10724,7 +10949,7 @@
        ]
       },
       {
-       "label": "Complete main mission",
+       "label": "In the &#91;Old Dam&#93;, place 3 Xiranite Relays",
        "rewards": [
         [
          "Oroberyl",
@@ -10737,7 +10962,7 @@
        ]
       },
       {
-       "label": "In , recover 2 Gear Template Crates",
+       "label": "In the &#91;Old Dam&#93;, recover 2 Gear Template Crates",
        "rewards": [
         [
          "Oroberyl",
@@ -10750,7 +10975,7 @@
        ]
       },
       {
-       "label": "In , unlock 4 TP Points",
+       "label": "In the &#91;Old Dam&#93;, unlock 4 TP Points",
        "rewards": [
         [
          "Oroberyl",
@@ -10763,7 +10988,7 @@
        ]
       },
       {
-       "label": "In , open any 3 Protocol Crates",
+       "label": "In the &#91;Old Dam&#93;, open any 3 Protocol Crates",
        "rewards": [
         [
          "Oroberyl",
@@ -10846,6 +11071,9 @@
     "asia": "2027-01-06T22:00:00Z",
     "americas": "2027-01-06T22:00:00Z"
    },
+   "unique": [
+    "Medal: BEST! ARENA OF TALOS-II!"
+   ],
    "partial": true,
    "totals": {},
    "groups": []

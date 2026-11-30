@@ -5,9 +5,9 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
   "note": "Derived from the Arknights: Endfield Wiki (endfield.wiki.gg) by its contributors. This data is shared under the same license.",
-  "fetched": "2026-11-25"
+  "fetched": "2026-11-30"
  },
- "fetched": "2026-11-25",
+ "fetched": "2026-11-30",
  "daily": {
   "url": "https://endfield.wiki.gg/wiki/Operational_Manual#Daily",
   "rewards": {
@@ -1070,15 +1070,6 @@
      "how": "region"
     },
     {
-     "name": "OD Project: Infra-Station II",
-     "type": "Exploration Mission",
-     "url": "https://endfield.wiki.gg/wiki/OD_Project%3A_Infra-Station_II",
-     "rewards": {
-      "Oroberyl": 50
-     },
-     "how": "region"
-    },
-    {
      "name": "Gear Artificing",
      "type": "Exploration Mission",
      "url": "https://endfield.wiki.gg/wiki/Gear_Artificing",
@@ -1226,6 +1217,15 @@
      "name": "OD Project: Reconstruction HQ I",
      "type": "Exploration Mission",
      "url": "https://endfield.wiki.gg/wiki/OD_Project%3A_Reconstruction_HQ_I",
+     "rewards": {
+      "Oroberyl": 50
+     },
+     "how": "region"
+    },
+    {
+     "name": "OD Project: Infra-Station II",
+     "type": "Exploration Mission",
+     "url": "https://endfield.wiki.gg/wiki/OD_Project%3A_Infra-Station_II",
      "rewards": {
       "Oroberyl": 50
      },
@@ -1484,15 +1484,6 @@
      "how": "region"
     },
     {
-     "name": "Treasure Beneath the Pond",
-     "type": "Exploration Mission",
-     "url": "https://endfield.wiki.gg/wiki/Treasure_Beneath_the_Pond",
-     "rewards": {
-      "Oroberyl": 50
-     },
-     "how": "region"
-    },
-    {
      "name": "The Road is Rough",
      "type": "Side Mission",
      "url": "https://endfield.wiki.gg/wiki/The_Road_is_Rough",
@@ -1570,6 +1561,15 @@
      "url": "https://endfield.wiki.gg/wiki/Tripod_Central",
      "rewards": {
       "Oroberyl": 30
+     },
+     "how": "region"
+    },
+    {
+     "name": "Treasure Beneath the Pond",
+     "type": "Exploration Mission",
+     "url": "https://endfield.wiki.gg/wiki/Treasure_Beneath_the_Pond",
+     "rewards": {
+      "Oroberyl": 50
      },
      "how": "region"
     },
@@ -1938,15 +1938,6 @@
      "how": "listed"
     },
     {
-     "name": "To Posterity",
-     "type": "Exploration Mission",
-     "url": "https://endfield.wiki.gg/wiki/To_Posterity",
-     "rewards": {
-      "Oroberyl": 75
-     },
-     "how": "listed"
-    },
-    {
      "name": "Store by the Corner I",
      "type": "Side Mission",
      "url": "https://endfield.wiki.gg/wiki/Store_by_the_Corner_I",
@@ -2015,6 +2006,15 @@
      "url": "https://endfield.wiki.gg/wiki/Spring's_Return_III",
      "rewards": {
       "Oroberyl": 25
+     },
+     "how": "listed"
+    },
+    {
+     "name": "To Posterity",
+     "type": "Exploration Mission",
+     "url": "https://endfield.wiki.gg/wiki/To_Posterity",
+     "rewards": {
+      "Oroberyl": 75
      },
      "how": "listed"
     }
@@ -2203,6 +2203,24 @@
      "how": "listed"
     },
     {
+     "name": "Rebuilding a Home II",
+     "type": "Side Mission",
+     "url": "https://endfield.wiki.gg/wiki/Rebuilding_a_Home_II",
+     "rewards": {
+      "Oroberyl": 50
+     },
+     "how": "region"
+    },
+    {
+     "name": "Rebuilding a Home III",
+     "type": "Side Mission",
+     "url": "https://endfield.wiki.gg/wiki/Rebuilding_a_Home_III",
+     "rewards": {
+      "Oroberyl": 50
+     },
+     "how": "region"
+    },
+    {
      "name": "Sorrow Sings in Silence",
      "type": "Exploration Mission",
      "url": "https://endfield.wiki.gg/wiki/Sorrow_Sings_in_Silence",
@@ -2315,7 +2333,44 @@
      "how": "story"
     }
    ],
-   "Meeting You in the World o'Shrooms": []
+   "Meeting You in the World o'Shrooms": [
+    {
+     "name": "Giga-Shroom Up Close",
+     "type": "Side Mission",
+     "url": "https://endfield.wiki.gg/wiki/Giga-Shroom_Up_Close",
+     "rewards": {
+      "Oroberyl": 75
+     },
+     "how": "region"
+    },
+    {
+     "name": "Rebuilding a Home I",
+     "type": "Side Mission",
+     "url": "https://endfield.wiki.gg/wiki/Rebuilding_a_Home_I",
+     "rewards": {
+      "Oroberyl": 50
+     },
+     "how": "region"
+    },
+    {
+     "name": "The Day After",
+     "type": "Side Mission",
+     "url": "https://endfield.wiki.gg/wiki/The_Day_After",
+     "rewards": {
+      "Oroberyl": 200
+     },
+     "how": "region"
+    },
+    {
+     "name": "Waffles to the Rescue: Return",
+     "type": "Side Mission",
+     "url": "https://endfield.wiki.gg/wiki/Waffles_to_the_Rescue%3A_Return",
+     "rewards": {
+      "Oroberyl": 600
+     },
+     "how": "region"
+    }
+   ]
   }
  },
  "exploration": {
@@ -2421,8 +2476,8 @@
      "aurylene": 20,
      "chests": 52,
      "rewards": {
-      "Origeometry": 2,
-      "Oroberyl": 1965
+      "Oroberyl": 1965,
+      "Origeometry": 2
      }
     },
     {
@@ -2537,8 +2592,8 @@
      "aurylene": 13,
      "chests": 43,
      "rewards": {
-      "Origeometry": 2,
-      "Oroberyl": 1390
+      "Oroberyl": 1390,
+      "Origeometry": 2
      }
     },
     {
@@ -2567,7 +2622,20 @@
      }
     }
    ],
-   "Meeting You in the World o'Shrooms": []
+   "Meeting You in the World o'Shrooms": [
+    {
+     "area": "Old Dam",
+     "url": "https://endfield.wiki.gg/wiki/Old_Dam",
+     "region": "Wuling",
+     "crates": 47,
+     "aurylene": 17,
+     "chests": 47,
+     "rewards": {
+      "Oroberyl": 1640,
+      "Origeometry": 3
+     }
+    }
+   ]
   },
   "outposts": {
    "Launch": [
@@ -2655,8 +2723,10 @@
      "items": 3
     },
     "Meeting You in the World o'Shrooms": {
-     "rewards": {},
-     "items": 0
+     "rewards": {
+      "Oroberyl": 305
+     },
+     "items": 3
     }
    }
   },
@@ -2920,7 +2990,8 @@
      "partial": "Wuling's table on the wiki ends at 190 Aurylene; its areas so far have 238"
     },
     "Meeting You in the World o'Shrooms": {
-     "rewards": {}
+     "rewards": {},
+     "partial": "Wuling's table on the wiki ends at 190 Aurylene; its areas so far have 255"
     }
    }
   }
@@ -3113,7 +3184,7 @@
      }
     },
     {
-     "count": 5,
+     "count": 6,
      "name": "Regional Development: Wuling",
      "section": "exploration",
      "url": "https://endfield.wiki.gg/wiki/Regional_Development",
@@ -3226,13 +3297,13 @@
      }
     },
     {
-     "count": 4,
+     "count": 5,
      "name": "Regional Development: Wuling",
      "section": "exploration",
      "url": "https://endfield.wiki.gg/wiki/Regional_Development",
      "rewards": {
-      "Basic HH Permit": 4,
-      "Oroberyl": 800
+      "Basic HH Permit": 5,
+      "Oroberyl": 1000
      },
      "estimate": true
     },
@@ -3268,13 +3339,13 @@
      }
     },
     {
-     "count": 4,
+     "count": 5,
      "name": "Regional Development: Wuling",
      "section": "exploration",
      "url": "https://endfield.wiki.gg/wiki/Regional_Development",
      "rewards": {
-      "Basic HH Permit": 4,
-      "Oroberyl": 800
+      "Basic HH Permit": 5,
+      "Oroberyl": 1000
      },
      "estimate": true
     },
@@ -3308,13 +3379,13 @@
      }
     },
     {
-     "count": 4,
+     "count": 5,
      "name": "Regional Development: Wuling",
      "section": "exploration",
      "url": "https://endfield.wiki.gg/wiki/Regional_Development",
      "rewards": {
-      "Basic HH Permit": 4,
-      "Oroberyl": 800
+      "Basic HH Permit": 5,
+      "Oroberyl": 1000
      },
      "estimate": true
     },
@@ -3339,13 +3410,13 @@
      }
     },
     {
-     "count": 3,
+     "count": 5,
      "name": "Regional Development: Wuling",
      "section": "exploration",
      "url": "https://endfield.wiki.gg/wiki/Regional_Development",
      "rewards": {
-      "Basic HH Permit": 3,
-      "Oroberyl": 600
+      "Basic HH Permit": 5,
+      "Oroberyl": 1000
      },
      "estimate": true
     },
@@ -3370,18 +3441,28 @@
      }
     },
     {
-     "count": 3,
+     "count": 4,
      "name": "Regional Development: Wuling",
      "section": "exploration",
      "url": "https://endfield.wiki.gg/wiki/Regional_Development",
      "rewards": {
-      "Basic HH Permit": 3,
-      "Oroberyl": 600
+      "Basic HH Permit": 4,
+      "Oroberyl": 800
      },
      "estimate": true
     }
    ],
-   "Meeting You in the World o'Shrooms": []
+   "Meeting You in the World o'Shrooms": [
+    {
+     "count": 1,
+     "name": "Intel Gathering",
+     "section": "exploration",
+     "url": "https://endfield.wiki.gg/wiki/Intel_Gathering",
+     "rewards": {
+      "Oroberyl": 200
+     }
+    }
+   ]
   }
  },
  "modes": {
@@ -3468,6 +3549,6 @@
    "exploration",
    "progression"
   ],
-  "quests": 214
+  "quests": 220
  }
 }
