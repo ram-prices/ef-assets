@@ -5,9 +5,9 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
   "note": "Derived from the Arknights: Endfield Wiki (endfield.wiki.gg) by its contributors. This data is shared under the same license.",
-  "fetched": "2026-11-30"
+  "fetched": "2026-12-07"
  },
- "fetched": "2026-11-30",
+ "fetched": "2026-12-07",
  "daily": {
   "url": "https://endfield.wiki.gg/wiki/Operational_Manual#Daily",
   "rewards": {
@@ -1034,15 +1034,6 @@
      "how": "region"
     },
     {
-     "name": "OD Project: Infra-Station I",
-     "type": "Exploration Mission",
-     "url": "https://endfield.wiki.gg/wiki/OD_Project%3A_Infra-Station_I",
-     "rewards": {
-      "Oroberyl": 50
-     },
-     "how": "region"
-    },
-    {
      "name": "Invisible Glyphs: Discovery",
      "type": "Side Mission",
      "url": "https://endfield.wiki.gg/wiki/Invisible_Glyphs%3A_Discovery",
@@ -1169,33 +1160,6 @@
      "how": "region"
     },
     {
-     "name": "Nameless Blades I",
-     "type": "Exploration Mission",
-     "url": "https://endfield.wiki.gg/wiki/Nameless_Blades_I",
-     "rewards": {
-      "Oroberyl": 50
-     },
-     "how": "launch"
-    },
-    {
-     "name": "Nameless Blades II",
-     "type": "Side Mission",
-     "url": "https://endfield.wiki.gg/wiki/Nameless_Blades_II",
-     "rewards": {
-      "Oroberyl": 50
-     },
-     "how": "launch"
-    },
-    {
-     "name": "Nameless Blades III",
-     "type": "Side Mission",
-     "url": "https://endfield.wiki.gg/wiki/Nameless_Blades_III",
-     "rewards": {
-      "Oroberyl": 50
-     },
-     "how": "launch"
-    },
-    {
      "name": "Miscellanies on Rampage",
      "type": "Exploration Mission",
      "url": "https://endfield.wiki.gg/wiki/Miscellanies_on_Rampage",
@@ -1212,6 +1176,15 @@
       "Oroberyl": 20
      },
      "how": "launch"
+    },
+    {
+     "name": "OD Project: Infra-Station I",
+     "type": "Exploration Mission",
+     "url": "https://endfield.wiki.gg/wiki/OD_Project%3A_Infra-Station_I",
+     "rewards": {
+      "Oroberyl": 50
+     },
+     "how": "region"
     },
     {
      "name": "OD Project: Reconstruction HQ I",
@@ -2185,6 +2158,33 @@
      "how": "listed"
     },
     {
+     "name": "Nameless Blades I",
+     "type": "Exploration Mission",
+     "url": "https://endfield.wiki.gg/wiki/Nameless_Blades_I",
+     "rewards": {
+      "Oroberyl": 50
+     },
+     "how": "listed"
+    },
+    {
+     "name": "Nameless Blades II",
+     "type": "Side Mission",
+     "url": "https://endfield.wiki.gg/wiki/Nameless_Blades_II",
+     "rewards": {
+      "Oroberyl": 50
+     },
+     "how": "listed"
+    },
+    {
+     "name": "Nameless Blades III",
+     "type": "Side Mission",
+     "url": "https://endfield.wiki.gg/wiki/Nameless_Blades_III",
+     "rewards": {
+      "Oroberyl": 50
+     },
+     "how": "listed"
+    },
+    {
      "name": "Outpost: Cloudseeder STN",
      "type": "Exploration Mission",
      "url": "https://endfield.wiki.gg/wiki/Outpost%3A_Cloudseeder_STN",
@@ -2201,24 +2201,6 @@
       "Oroberyl": 50
      },
      "how": "listed"
-    },
-    {
-     "name": "Rebuilding a Home II",
-     "type": "Side Mission",
-     "url": "https://endfield.wiki.gg/wiki/Rebuilding_a_Home_II",
-     "rewards": {
-      "Oroberyl": 50
-     },
-     "how": "region"
-    },
-    {
-     "name": "Rebuilding a Home III",
-     "type": "Side Mission",
-     "url": "https://endfield.wiki.gg/wiki/Rebuilding_a_Home_III",
-     "rewards": {
-      "Oroberyl": 50
-     },
-     "how": "region"
     },
     {
      "name": "Sorrow Sings in Silence",
@@ -2341,7 +2323,7 @@
      "rewards": {
       "Oroberyl": 75
      },
-     "how": "region"
+     "how": "listed"
     },
     {
      "name": "Rebuilding a Home I",
@@ -2350,7 +2332,25 @@
      "rewards": {
       "Oroberyl": 50
      },
-     "how": "region"
+     "how": "listed"
+    },
+    {
+     "name": "Rebuilding a Home II",
+     "type": "Side Mission",
+     "url": "https://endfield.wiki.gg/wiki/Rebuilding_a_Home_II",
+     "rewards": {
+      "Oroberyl": 50
+     },
+     "how": "listed"
+    },
+    {
+     "name": "Rebuilding a Home III",
+     "type": "Side Mission",
+     "url": "https://endfield.wiki.gg/wiki/Rebuilding_a_Home_III",
+     "rewards": {
+      "Oroberyl": 50
+     },
+     "how": "listed"
     },
     {
      "name": "The Day After",
@@ -2359,7 +2359,7 @@
      "rewards": {
       "Oroberyl": 200
      },
-     "how": "region"
+     "how": "listed"
     },
     {
      "name": "Waffles to the Rescue: Return",
@@ -2951,6 +2951,42 @@
       "rewards": {
        "Origeometry": 3
       }
+     },
+     {
+      "total": 202,
+      "rewards": {
+       "Origeometry": 3
+      }
+     },
+     {
+      "total": 214,
+      "rewards": {
+       "Origeometry": 3
+      }
+     },
+     {
+      "total": 226,
+      "rewards": {
+       "Origeometry": 3
+      }
+     },
+     {
+      "total": 238,
+      "rewards": {
+       "Origeometry": 3
+      }
+     },
+     {
+      "total": 250,
+      "rewards": {
+       "Origeometry": 3
+      }
+     },
+     {
+      "total": 257,
+      "rewards": {
+       "Origeometry": 3
+      }
      }
     ]
    },
@@ -2978,20 +3014,22 @@
     "Homecoming": {
      "rewards": {
       "Origeometry": 12
-     },
-     "partial": "Wuling's table on the wiki ends at 190 Aurylene; its areas so far have 197"
+     }
     },
     "Dreamscape of Wind and Snow": {
-     "rewards": {},
-     "partial": "Wuling's table on the wiki ends at 190 Aurylene; its areas so far have 210"
+     "rewards": {
+      "Origeometry": 3
+     }
     },
     "Sanctuary of Ink": {
-     "rewards": {},
-     "partial": "Wuling's table on the wiki ends at 190 Aurylene; its areas so far have 238"
+     "rewards": {
+      "Origeometry": 9
+     }
     },
     "Meeting You in the World o'Shrooms": {
-     "rewards": {},
-     "partial": "Wuling's table on the wiki ends at 190 Aurylene; its areas so far have 255"
+     "rewards": {
+      "Origeometry": 3
+     }
     }
    }
   }

@@ -4,7 +4,7 @@
   "url": "https://endfield.wiki.gg",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "fetched": "2026-11-30"
+  "fetched": "2026-12-07"
  },
  "findings": [
   {
@@ -444,6 +444,7 @@
    "type": "Read Pad",
    "region": "Valley IV",
    "area": "Power Plateau",
+   "parts": 2,
    "text": "Yulia: Test. Can you hear me?\n\n???: Channel stable. Signal clear. So... have you reached a decision?\n\nYulia: Your offer... tempts. But shadows shouldn't negotiate without lanterns. Who are you? What do you really want?\n\n???: Our demand is precise: every comms log from that explosion in Valley IV twenty years ago.\n\nYulia: You mean ... When the Great Originium Oak exploded? Why?\n\n???: That's not your question to ask.\n\nYulia: ...I'm done being a pawn. State your true endgame, or this conversation ends now.",
    "icon": "https://endfield.wiki.gg/images/Finding_Read_Pad.png"
   },
@@ -718,6 +719,7 @@
    "type": "Electronic Screen",
    "region": "Wuling",
    "area": "Sword Vault Dale",
+   "parts": 4,
    "text": "Search results for: \"Chi Xiao\" (transl. Crimson Sky) (History Section)\n----\nConquest by the Crimson Ameer (Sargon)\n\nA popular Acahuallan epic about the conquests and territorial expansions of a Sargonian warlord named the \"Crimson Ameer\". His armies were known for their crimson-colored banners and brutal tactics. To this day, scholars still debate if this work is largely mythological or how much of it was actually based on historical facts.\n\nAnnals of the Empyrean Court, Scroll 7 (Yan)\n\nA part of the secret histories recorded by the interior courts of Great Yan. The records specifically focus on major events of the Yanese imperial court and of various regions across a specified period during the reign of the True Lung. It is an important historical source for studying the shifts and changes of Yanese administration and government.\n\nFall of the Crimson Coats (Victoria)\n\nA work of military history about the Crimson Guards, their annihilation during a succession war, and how they were eventually forgotten. It is a narrative of sorrow and betrayal.\n\nCrimson Snow: Fall of the Old Houses (Ursus)\n\nWritten by a fugitive scholar from Ursus. The work analyzes how the old nobility of Ursus gradually lost their authority and influence during the unrest. The \"Crimson Snow\" in the title refers to fresh blood and hints at the melting away of old noble powers and privileges.\n\n......",
    "icon": "https://endfield.wiki.gg/images/Finding_Electronic_Screen.png"
   },
@@ -1074,6 +1076,7 @@
    "type": "Note",
    "region": "Valley IV",
    "area": "The Hub",
+   "parts": 3,
    "text": "Page 1=\nMaybe I should look for a clever short cut to optimize existing designs of Originium batteries.\n\nBut where could I find these short cuts...? The Æther Test Site? That doesn't sound realistic at all...\n\nMaybe I should try using the black grease...\n\nThe grease burns too poorly. The heat of combustion is way below that of Originium... The substance is hardly useful.\n|-|\nPage 2=\nA few scientists came up with various theories about the black grease... \"Fossil fuel\" does sound like a fitting name. I guess I'll start using this name as well.\n\nSome believe that such fuels also exist on Terra. The only reason we failed to find it there was Originium. The crystal \"ate\" it all up, supposedly.\n\nI generated another hypothesis... Perhaps we had better fuels on Terra, but they were all \"eaten up\" by Originium.\n\nPerhaps Talos-II offered a better chance. Maybe we can find better sources of fuel in this place.\n|-|\nPage 3=\nIf we fail to dig it out from the natural environment, or if such substance never existed ... we'll come up with something else.\n\nWe can utilize the Aggeloi... This actually sounds like a feasible plan.\n\nHumanity has occasionally found materials with special properties from Aggeloid remains. Ankhors would forcibly gather and \"mash\" various bits of matter together in the process of Aggeloid formation, and give rise to these special materials at the same time — It's just like how the Yanese forged their superb alloys all those years ago.\n\nBut this requires better understanding of Ankhors... A field of expertise that I'm lacking in...\n\nHow would I design the three material input ports of a processing facility to achieve Ankhor-like production...?\n\nI can start by sketching a blueprint...\n\nWhat did those UWST slogans say again? Even a shop floor crew mate can do serious science!",
    "icon": "https://endfield.wiki.gg/images/Finding_Note.png"
   },
@@ -1538,7 +1541,8 @@
    "type": "Note",
    "region": "Valley IV",
    "area": "Power Plateau",
-   "text": "Page 1=\nA fourth of our hatred.\nIt shall be remembered, and be made whole.\n|-|\nPage 2=\nA fourth of our fury.\nIt shall be engraved, and be made whole.\n|-|\nPage 3=\nA fourth of our suffering.\nIt shall be glorified, and be made whole.\n|-|\nPage 4=\nA fourth of our pain.\nIt shall be illustrated, and be made whole.",
+   "parts": 4,
+   "text": "A fourth of our hatred.\nIt shall be remembered, and be made whole.",
    "icon": "https://endfield.wiki.gg/images/Finding_Note.png"
   },
   {
@@ -1675,6 +1679,7 @@
    "order": 150,
    "type": "Note",
    "region": "Valley IV",
+   "parts": 2,
    "text": "......\n\nWhen I first arrived, I literally sold out my stock whenever I open shop. Choosing to do business in Valley IV seemed like the right choice at that time!\n\nBuyers from the TGCC often praised my gear for sturdiness and durability. And thank Talos for the mercenaries of Seš'qa (if I ever run into them again, I better give them my most sincere token of appreciation). If they didn't help me carry the cargo crates, I'd probably get stuck at Valley Fort not knowing what to do.\n\nSo, having witnessed the prosperity shortly after arriving, I decided to set up a permanent place in Valley IV and apply for a branch at the Origin Lodespring. The crew mates complained that my shop is too far away from their place and the getting back and forth can be quite a hassle.",
    "icon": "https://endfield.wiki.gg/images/Finding_Note.png"
   },
@@ -1979,6 +1984,7 @@
    "type": "Notebook",
    "region": "Wuling",
    "area": "Wuling City",
+   "parts": 4,
    "text": "The \"Bell of Three Presences\" represents the eyes, the hands, and the heart — symbolizing careful observation, diligent practice, and sincere dedication.\n\nAbsolutely marvelous. Is this a Yan antique? Could it be from Baizao, two centuries ago?\n\nWhat other antiques are there in Wuling? I'd love to see them all.\n\nIt would be great if there were some ancient weapons around.",
    "icon": "https://endfield.wiki.gg/images/Finding_Notebook.png"
   },
@@ -2001,6 +2007,7 @@
    "type": "Expensive Book",
    "region": "Wuling",
    "area": "Wuling City",
+   "parts": 2,
    "text": "The name \"Sword Quenching Marsh\" is steeped in legend. They say that ages ago, a Tianshi forged their sword here, cooling it in the lake and testing it by slicing through a peak, until the water level dropped by five feet.\n\nI care little for the forging or tempering of sword.\n\nWhat I truly wish to know is if Wuling harbors any genuine, profound swordsmanship.\n\nI wonder if, in this lifetime, I'll ever have the chance to witness Chi Xiao.\n\nI don't mean the clumsy tricks of youngsters, but the true mastery of a grandmaster.\n\nYet I truly have no idea where she might be.",
    "icon": "https://endfield.wiki.gg/images/Finding_Expensive_Book.png"
   },
@@ -2034,6 +2041,7 @@
    "type": "Notebook",
    "region": "Wuling",
    "area": "Wuling City",
+   "parts": 2,
    "text": "Page 1=\nHow strange.\n\nSeveral merchants traveling near the edge of Jingyu Valley reported a sudden burning sensation in their throats and observed smoke.\n\nUpon inspection, their respiratory tracts were indeed damaged.\n\nAnd their optic nerves were slightly affected...\n\nCould there be new Aggeloi construct patterns?\n|-|\nPage 2=\nTreatment isn't difficult.\n\nBut one patient exhibits marked mental agitation, while another is lethargic.\n\nThis is truly odd. Do toxic substances pick who they attack?\n\nI've reported everything to the watchguards.",
    "icon": "https://endfield.wiki.gg/images/Finding_Notebook.png"
   },
@@ -2156,6 +2164,7 @@
    "type": "Expensive Book",
    "region": "Wuling",
    "area": "Wuling City",
+   "parts": 3,
    "text": "This gear batch designed for Yinglung might finally be ready for civilian adaptation.\n\nBut costs on making the Type 50 gear remain stubborn.\n\nConverting this batch for civilian use is a headache ... just like Li's heavy gear...",
    "icon": "https://endfield.wiki.gg/images/Finding_Expensive_Book.png"
   },
@@ -2266,6 +2275,7 @@
    "type": "Expensive Book",
    "region": "Wuling",
    "area": "Wuling City",
+   "parts": 2,
    "text": "I come here whenever my mind feels heavy.\n\nJust a lift of my eyes is enough to see the Blight spreading over the water.\n\nFrom here, I can see the mounts lying shackled in ruin, the rivers chained in destruction. Merciless, icy death unfolds not far from me — strangely beautiful, as if it were meant to be this way.\n\nBlight brings inevitable destruction. What fire must we kindle in our hearts to drive away its cold?",
    "icon": "https://endfield.wiki.gg/images/Finding_Expensive_Book.png"
   },
@@ -2607,6 +2617,7 @@
    "type": "Note",
    "region": "Wuling",
    "area": "Qingbo Stockade",
+   "parts": 2,
    "text": "Your crossbows and your Arts. None of them are strong enough.\n\nAccept the hazefyre.\n\nAccept the weapons wreathed in hazefyre.\n\nWuling is just the beginning...\n\nThe Baws ... shall let you witness the future.",
    "icon": "https://endfield.wiki.gg/images/Finding_Note.png"
   },
@@ -2618,6 +2629,7 @@
    "type": "Note",
    "region": "Wuling",
    "area": "Qingbo Stockade",
+   "parts": 2,
    "text": "Protect my family\n\nSafely en route\n\nAnd safely home\n\nAway from Tianshi captors\n\nAnd free from Splatter attacks",
    "icon": "https://endfield.wiki.gg/images/Finding_Note.png"
   },
@@ -3103,6 +3115,7 @@
    "type": "Notebook",
    "region": "Wuling",
    "area": "North Wuling Exclusion Zone",
+   "parts": 3,
    "text": "The crates contain several industrial machine parts.\n\nOn first glance, the parts were mistakenly treated as tools for the pre- disaster Science Station expansion project. Closer inspection revealed that they might be parts of a Xiranite-dispersing machine, making them items related to the Xiranite dispersal project.\n\nRemember to take them to the Test Area. See if they belong to any of the Tianshi working on projects related to the Type-C Tianshi Pillars.\n\nAnd PLEASE use some tact. The sight of the salvage might trigger memories. The last thing I want is one of you spouting blightery like: \"Check this out! We found your stuff!\"",
    "icon": "https://endfield.wiki.gg/images/Finding_Notebook.png"
   },
@@ -3210,9 +3223,11 @@
    "name": "Data Log: Yinglung Pillar Coordinates",
    "category": "Manuscripts",
    "order": 290,
+   "type": "File Blue",
    "region": "Wuling",
    "area": "North Wuling Exclusion Zone",
-   "text": "......\n\nTanjian Hall: Planting complete. Coordinates below:\n\n[ATTACHMENT DAMAGED]\n\nQuelltide Levee: Planting complete. Coordinates below:\n\n[ATTACHMENT DAMAGED]\n\nTianshi Pillar R&D Center: Planting complete. Coordinates below:\n\n[ATTACHMENT 3]"
+   "text": "......\n\nTanjian Hall: Planting complete. Coordinates below:\n\n[ATTACHMENT DAMAGED]\n\nQuelltide Levee: Planting complete. Coordinates below:\n\n[ATTACHMENT DAMAGED]\n\nTianshi Pillar R&D Center: Planting complete. Coordinates below:\n\n[ATTACHMENT 3]",
+   "icon": "https://endfield.wiki.gg/images/Finding_File_Blue.png"
   },
   {
    "id": "manuscripts-communication-log",
@@ -3252,10 +3267,11 @@
    "name": "Memo: Penned in Twisted Handwriting",
    "category": "Manuscripts",
    "order": 294,
+   "type": "Paper Stack",
    "region": "Wuling",
    "area": "Snowy Forest",
    "text": "He abandoned this place.\n\nHe abandoned us.",
-   "icon": "game:prts/icon/prts_c34m_manuscript"
+   "icon": "https://endfield.wiki.gg/images/Finding_Paper_Stack.png"
   },
   {
    "id": "manuscripts-records-written-by-someone",
@@ -3287,6 +3303,7 @@
    "type": "Old Book",
    "region": "Wuling",
    "area": "Snowy Forest",
+   "parts": 3,
    "text": "(Messy handwriting) Very invigorating!\n\n......\n\nThere is a Yanese tale of unclean beings created by \"distractions\". Such beings are neither demon nor phantoms, and lack a permanent form.\n\nWhen night falls, these unclean beings would secretly feed on the sentient subconsciousness and memories of their hosts. And thus, without any signs of poisoning or ailment, the hosts would die as their minds fade away.\n\n......\n\n(Messy scribbles that convey fear) WHAT THE HELL! I should stick to coffee to stay awake next time.",
    "icon": "https://endfield.wiki.gg/images/Finding_Old_Book.png"
   },
@@ -3295,9 +3312,11 @@
    "name": "Memo: Neatly Written",
    "category": "Manuscripts",
    "order": 298,
+   "type": "Paper Stack",
    "region": "Wuling",
    "area": "Snowy Forest",
-   "text": "I should go. I must leave.\n\nPut this place behind me, and free myself from unrealistic fantasies."
+   "text": "I should go. I must leave.\n\nPut this place behind me, and free myself from unrealistic fantasies.",
+   "icon": "https://endfield.wiki.gg/images/Finding_Paper_Stack.png"
   },
   {
    "id": "manuscripts-memo-old-and-worn",
@@ -3315,9 +3334,11 @@
    "name": "Page: Torn from a Notebook",
    "category": "Manuscripts",
    "order": 300,
+   "type": "Paper Stack",
    "region": "Wuling",
    "area": "Snowy Forest",
-   "text": "......\n\nTo Him, the fall is only temporary.\n\nI shall continue to press forward under His gaze.\n\n......"
+   "text": "......\n\nTo Him, the fall is only temporary.\n\nI shall continue to press forward under His gaze.\n\n......",
+   "icon": "https://endfield.wiki.gg/images/Finding_Paper_Stack.png"
   },
   {
    "id": "manuscripts-sketcher-s-astonishment",
@@ -3346,9 +3367,11 @@
    "name": "Notes: A Hopeless Soul",
    "category": "Manuscripts",
    "order": 303,
+   "type": "Paper Stack",
    "region": "Wuling",
    "area": "Snowy Forest",
-   "text": "The food is gradually losing its taste.\n\nI might be losing my appetite. Maybe it's my ideas. Perhaps it's my desire?\n\nThere is no sound, no response...\n\nEverything is losing its meaning."
+   "text": "The food is gradually losing its taste.\n\nI might be losing my appetite. Maybe it's my ideas. Perhaps it's my desire?\n\nThere is no sound, no response...\n\nEverything is losing its meaning.",
+   "icon": "https://endfield.wiki.gg/images/Finding_Paper_Stack.png"
   },
   {
    "id": "manuscripts-memo-member-of-the-ystf",
@@ -3366,45 +3389,55 @@
    "name": "Memo: Left Under the Branch",
    "category": "Manuscripts",
    "order": 305,
+   "type": "Paper Stack",
    "region": "Wuling",
    "area": "Snowy Forest",
-   "text": "I did not expect such a young little sapling to respond to my calls.\n\nIt is another sign of fate. The forest itself is helping me.\n\nPerhaps they can help me chase away fowlbeasts that accidentally enter my Array.\n\nNo. It won't work. The fowls will just build nests on them."
+   "text": "I did not expect such a young little sapling to respond to my calls.\n\nIt is another sign of fate. The forest itself is helping me.\n\nPerhaps they can help me chase away fowlbeasts that accidentally enter my Array.\n\nNo. It won't work. The fowls will just build nests on them.",
+   "icon": "https://endfield.wiki.gg/images/Finding_Paper_Stack.png"
   },
   {
    "id": "manuscripts-letter-drafted-by-a-snowpriestess",
    "name": "Letter: Drafted by a Snowpriestess",
    "category": "Manuscripts",
    "order": 306,
+   "type": "Paper Stack",
    "region": "Wuling",
    "area": "Snowy Forest",
-   "text": "I had a nightmare. A crimson Talos hanged over my head while I trudged through the woods.\n\nI kept walking to leave its presence, but only exhausted every ounce of my strength.\n\nAt the moment of my collapse, the suffocating nightmare was dispelled by a sudden gust of cold wind. The freezing sensation woke me.\n\nI raised my head and realized I was only a few steps away from the edge of a precipitous drop.\n\nAnd for some reason, the forest became wholly covered in snow. Distant mountains, donned in pristine white caps, gradually revealed themselves through the fog.\n\nThat sudden coldness ... can it be a revelation from Sami?\n\nI didn't get anything for years, not in any of all those dream dives I'd made. This is the first time I've grazed past His tracks.\n\nHere I shall stay."
+   "text": "I had a nightmare. A crimson Talos hanged over my head while I trudged through the woods.\n\nI kept walking to leave its presence, but only exhausted every ounce of my strength.\n\nAt the moment of my collapse, the suffocating nightmare was dispelled by a sudden gust of cold wind. The freezing sensation woke me.\n\nI raised my head and realized I was only a few steps away from the edge of a precipitous drop.\n\nAnd for some reason, the forest became wholly covered in snow. Distant mountains, donned in pristine white caps, gradually revealed themselves through the fog.\n\nThat sudden coldness ... can it be a revelation from Sami?\n\nI didn't get anything for years, not in any of all those dream dives I'd made. This is the first time I've grazed past His tracks.\n\nHere I shall stay.",
+   "icon": "https://endfield.wiki.gg/images/Finding_Paper_Stack.png"
   },
   {
    "id": "manuscripts-notes-a-snowpriestess-s-dream",
    "name": "Notes: A Snowpriestess's Dream",
    "category": "Manuscripts",
    "order": 307,
+   "type": "Paper Stack",
    "region": "Wuling",
    "area": "Snowy Forest",
-   "text": "Night, with Low Heavenly Lights\n\nI heard the sound of hooves but the fur was too thick. I was jolted from my dreams and couldn't get back to sleep afterwards.\n\nNight, with Full Moon and Shrilling Fowls\n\nIt was a short dream where I saw small, flickering lights of fire.\n\nThe Hunting Moon\n\nI haven't dreamed for a while. Autumn hardly came to the valley, and the winter felt colder than the last. This place is becoming more like Samivegr.\n\nAfternoon, with Migrating Hornbeasts\n\nWhile heading to the east of the valley, a blurry idea came to me. I can use the stones here to build a sturdy fireplace.\n\nNight, with Howling Winds\n\nIn my dreams see the flickering fire and the outlines of a forest cabin. I figured out what He is trying to say."
+   "text": "Night, with Low Heavenly Lights\n\nI heard the sound of hooves but the fur was too thick. I was jolted from my dreams and couldn't get back to sleep afterwards.\n\nNight, with Full Moon and Shrilling Fowls\n\nIt was a short dream where I saw small, flickering lights of fire.\n\nThe Hunting Moon\n\nI haven't dreamed for a while. Autumn hardly came to the valley, and the winter felt colder than the last. This place is becoming more like Samivegr.\n\nAfternoon, with Migrating Hornbeasts\n\nWhile heading to the east of the valley, a blurry idea came to me. I can use the stones here to build a sturdy fireplace.\n\nNight, with Howling Winds\n\nIn my dreams see the flickering fire and the outlines of a forest cabin. I figured out what He is trying to say.",
+   "icon": "https://endfield.wiki.gg/images/Finding_Paper_Stack.png"
   },
   {
    "id": "manuscripts-research-notes-by-an-old-snowpriestess",
    "name": "Research Notes: By an Old Snowpriestess",
    "category": "Manuscripts",
    "order": 308,
+   "type": "Paper Stack",
    "region": "Wuling",
    "area": "Snowy Forest",
-   "text": "Valley south. The Breath of Hoarfrost has injured a lactating hornbeast ewe.\n\nIs there a way to keep them out of the ritual area?\n\nOh Sami, please give me a sign.\n\nBreath of Hoarfrost-improvements: Impossible\n\nI had the woodcrafts move the berry shrubs out of the valley. It worked."
+   "text": "Valley south. The Breath of Hoarfrost has injured a lactating hornbeast ewe.\n\nIs there a way to keep them out of the ritual area?\n\nOh Sami, please give me a sign.\n\nBreath of Hoarfrost-improvements: Impossible\n\nI had the woodcrafts move the berry shrubs out of the valley. It worked.",
+   "icon": "https://endfield.wiki.gg/images/Finding_Paper_Stack.png"
   },
   {
    "id": "manuscripts-notes-records-of-various-findings",
    "name": "Notes: Records of Various Findings",
    "category": "Manuscripts",
    "order": 309,
+   "type": "Paper Stack",
    "region": "Wuling",
    "area": "Snowy Forest",
-   "text": "The hornbeasts from the south don't taste as good. Meat is too lean for roast. Good enough for stew, though.\n\nThe merchant who fell off the cliff gave me excellent herbal spices perfect for marinating long-ear fillets.I still feel very warm after the meal.\n\n......\n\nThe long-leafed herbs growing at the bottom of the valley are good for hornbeast stew. When sending the next fowl post north, make the beast take some of the herbs along."
+   "text": "The hornbeasts from the south don't taste as good. Meat is too lean for roast. Good enough for stew, though.\n\nThe merchant who fell off the cliff gave me excellent herbal spices perfect for marinating long-ear fillets.I still feel very warm after the meal.\n\n......\n\nThe long-leafed herbs growing at the bottom of the valley are good for hornbeast stew. When sending the next fowl post north, make the beast take some of the herbs along.",
+   "icon": "https://endfield.wiki.gg/images/Finding_Paper_Stack.png"
   },
   {
    "id": "manuscripts-andre-s-research-notes",
@@ -3422,45 +3455,55 @@
    "name": "Handwritten Notes: Translated by Typhoeus",
    "category": "Manuscripts",
    "order": 311,
+   "type": "Paper Stack",
    "region": "Wuling",
    "area": "Snowy Forest",
-   "text": "Ritual: Scroll of Spirit Calling\n\nIf the spirit is trapped in the depths of the dream, find an open place surrounded by ancient trees and raise shrines accordingly.\n\nThe three shrines are connected to one another, thereby creating a channel that breaches the barrier between dreamscape and reality. The opening lets the seeker peer into dreams, and lets the lost see a way out.\n\nDuring the ritual, no living being is allowed to cross the ring..."
+   "text": "Ritual: Scroll of Spirit Calling\n\nIf the spirit is trapped in the depths of the dream, find an open place surrounded by ancient trees and raise shrines accordingly.\n\nThe three shrines are connected to one another, thereby creating a channel that breaches the barrier between dreamscape and reality. The opening lets the seeker peer into dreams, and lets the lost see a way out.\n\nDuring the ritual, no living being is allowed to cross the ring...",
+   "icon": "https://endfield.wiki.gg/images/Finding_Paper_Stack.png"
   },
   {
    "id": "manuscripts-notes-final-words",
    "name": "Notes: Final Words",
    "category": "Manuscripts",
    "order": 312,
+   "type": "Paper Stack",
    "region": "Wuling",
    "area": "Snowy Forest",
-   "text": "This is the seventeenth attempt. And the last one.\n\nI followed the records and created the shrines in the forest. Countless times I've cut my fingers and moistened the snow with my blood just to hear Him breathe.\n\nI thought His eyes are still searching for a way home behind the gossamer veil.\n\nBut there is nothing. I can't sense anything...\n\nI am so old that my sight is failing ... I want to leave. The shrines, the runes, and the rituals... I no longer have the strength to sustain them.\n\nIf anyone were to discover my notes, please do not scoff at my weakness. At least I could steal a last glance of Myrkwood and Wintertooth Mountains ... before I went."
+   "text": "This is the seventeenth attempt. And the last one.\n\nI followed the records and created the shrines in the forest. Countless times I've cut my fingers and moistened the snow with my blood just to hear Him breathe.\n\nI thought His eyes are still searching for a way home behind the gossamer veil.\n\nBut there is nothing. I can't sense anything...\n\nI am so old that my sight is failing ... I want to leave. The shrines, the runes, and the rituals... I no longer have the strength to sustain them.\n\nIf anyone were to discover my notes, please do not scoff at my weakness. At least I could steal a last glance of Myrkwood and Wintertooth Mountains ... before I went.",
+   "icon": "https://endfield.wiki.gg/images/Finding_Paper_Stack.png"
   },
   {
    "id": "manuscripts-diary-last-entry",
    "name": "Diary: Last Entry",
    "category": "Manuscripts",
    "order": 313,
+   "type": "Paper Stack",
    "region": "Wuling",
    "area": "Snowy Forest",
-   "text": "It failed again....\n\nThe channel was reopened. Numerous witchcraft spawns entered but nothing was found.\n\nI knew my body wouldn't survive this winter. Blood came up when I coughed and it soaked the earth beneath my feet.\n\nBut I will not leave.\n\nI shall die here. If you find me, turn my bones into arrows and my spirit into lamp fire... Purge the obstacles ... and light the way...\n\nIf anyone were to ... pick up this diary, I beg you to complete what I've started.\n\nHelp Him find a way home."
+   "text": "It failed again....\n\nThe channel was reopened. Numerous witchcraft spawns entered but nothing was found.\n\nI knew my body wouldn't survive this winter. Blood came up when I coughed and it soaked the earth beneath my feet.\n\nBut I will not leave.\n\nI shall die here. If you find me, turn my bones into arrows and my spirit into lamp fire... Purge the obstacles ... and light the way...\n\nIf anyone were to ... pick up this diary, I beg you to complete what I've started.\n\nHelp Him find a way home.",
+   "icon": "https://endfield.wiki.gg/images/Finding_Paper_Stack.png"
   },
   {
    "id": "manuscripts-more-handwritten-notes-translated-by-typhoeus",
    "name": "More Handwritten Notes: Translated by Typhoeus",
    "category": "Manuscripts",
    "order": 314,
+   "type": "Paper Stack",
    "region": "Wuling",
    "area": "Snowy Forest",
-   "text": "Ritual: Scroll of Spirit Diving\n\nThe three shrines have been established, but only offer a glimpse of the dreamscape's reflection.\n\nAnother three shrines must be set up. The dream diver's brows can be used as the inducing agent to unite the powers of all three shrines. This will allow the seeker to dive straight to the depths of dreamscape.\n\nOpening the channel is one thing, but the path of return will be hard to seek..."
+   "text": "Ritual: Scroll of Spirit Diving\n\nThe three shrines have been established, but only offer a glimpse of the dreamscape's reflection.\n\nAnother three shrines must be set up. The dream diver's brows can be used as the inducing agent to unite the powers of all three shrines. This will allow the seeker to dive straight to the depths of dreamscape.\n\nOpening the channel is one thing, but the path of return will be hard to seek...",
+   "icon": "https://endfield.wiki.gg/images/Finding_Paper_Stack.png"
   },
   {
    "id": "manuscripts-notes-scrawled",
    "name": "Notes: Scrawled",
    "category": "Manuscripts",
    "order": 315,
+   "type": "Paper Stack",
    "region": "Wuling",
    "area": "Snowy Forest",
-   "text": "Success. Even the mountain rocks are helping me."
+   "text": "Success. Even the mountain rocks are helping me.",
+   "icon": "https://endfield.wiki.gg/images/Finding_Paper_Stack.png"
   },
   {
    "id": "manuscripts-quick-tour-urban-landscape",
@@ -3723,6 +3766,7 @@
    "type": "Notebook",
    "region": "Wuling",
    "area": "Si's Painting",
+   "parts": 3,
    "text": "......\n\nSomeone painted the machines that supply Xiranite, but the Xiranite itself ... is real.\n\nI had many ideas before entering the painting. One of them even regarded it as a whimsical realm composed using specialized chiaroscuro effects.\n\nBut now, as I scratch out these words on paper, my previous ideas have already been overturned.\n\nThe \"virtual elements\" of the painting, if it could be combined with the \"realistic elements\" of our labs, might help us defeat many existing technical challenges.",
    "icon": "https://endfield.wiki.gg/images/Finding_Notebook.png"
   },

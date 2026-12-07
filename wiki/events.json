@@ -5,9 +5,9 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
   "note": "Derived from the Arknights: Endfield Wiki (endfield.wiki.gg) by its contributors. This data is shared under the same license.",
-  "fetched": "2026-11-30"
+  "fetched": "2026-12-07"
  },
- "fetched": "2026-11-30",
+ "fetched": "2026-12-07",
  "events": {
   "1": {
    "name": "Gently Flows Qingbo",
@@ -10997,6 +10997,168 @@
         [
          "Mark of Perseverance",
          1
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "97": {
+   "name": "Monumental Revelation: Tyranny",
+   "page": "Monumental Revelation: Tyranny",
+   "url": "https://endfield.wiki.gg/wiki/Monumental_Revelation%3A_Tyranny",
+   "end": {
+    "asia": "2026-12-08T20:00:00Z",
+    "americas": "2026-12-09T09:00:00Z"
+   },
+   "totals": {
+    "T-Creds": 90000,
+    "Oroberyl": 1200,
+    "Arms INSP Set": 30,
+    "Protohedron": 24,
+    "Advanced Cognitive Carrier": 15,
+    "Advanced Progression Selection Crate Ⅱ": 10,
+    "Protoset": 6,
+    "Heavy Cast Die": 6
+   },
+   "groups": [
+    {
+     "title": "Missions & Rewards",
+     "rows": [
+      {
+       "label": "Complete \"Critters That Dig\" in Normal mode",
+       "rewards": [
+        [
+         "Oroberyl",
+         150
+        ],
+        [
+         "Advanced Cognitive Carrier",
+         5
+        ],
+        [
+         "Arms INSP Set",
+         10
+        ]
+       ]
+      },
+      {
+       "label": "Complete \"Shadows That Bind\" in Normal mode",
+       "rewards": [
+        [
+         "Oroberyl",
+         150
+        ],
+        [
+         "Advanced Cognitive Carrier",
+         5
+        ],
+        [
+         "Arms INSP Set",
+         10
+        ]
+       ]
+      },
+      {
+       "label": "Complete \"Woodcrafts That Link\" in Normal mode",
+       "rewards": [
+        [
+         "Oroberyl",
+         150
+        ],
+        [
+         "Advanced Cognitive Carrier",
+         5
+        ],
+        [
+         "Arms INSP Set",
+         10
+        ]
+       ]
+      },
+      {
+       "label": "Complete \"Hatred That Sprawls\" in Normal mode",
+       "rewards": [
+        [
+         "Oroberyl",
+         150
+        ],
+        [
+         "Protoset",
+         6
+        ],
+        [
+         "T-Creds",
+         30000
+        ]
+       ]
+      },
+      {
+       "label": "Challenge any \"Murmurs of the Deep Forest\" stages 4 times",
+       "rewards": [
+        [
+         "Oroberyl",
+         150
+        ],
+        [
+         "Heavy Cast Die",
+         6
+        ],
+        [
+         "T-Creds",
+         30000
+        ]
+       ]
+      },
+      {
+       "label": "Challenge any \"Murmurs of the Deep Forest\" stage in Agony Mode 1 time",
+       "rewards": [
+        [
+         "Oroberyl",
+         150
+        ],
+        [
+         "Protohedron",
+         8
+        ],
+        [
+         "T-Creds",
+         30000
+        ]
+       ]
+      },
+      {
+       "label": "Deal a total of 1M DMG to enemies in stages",
+       "rewards": [
+        [
+         "Oroberyl",
+         150
+        ],
+        [
+         "Advanced Progression Selection Crate Ⅱ",
+         5
+        ],
+        [
+         "Protohedron",
+         8
+        ]
+       ]
+      },
+      {
+       "label": "Challenge any stages 4 times",
+       "rewards": [
+        [
+         "Oroberyl",
+         150
+        ],
+        [
+         "Advanced Progression Selection Crate Ⅱ",
+         5
+        ],
+        [
+         "Protohedron",
+         8
         ]
        ]
       }
