@@ -5,9 +5,9 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
   "note": "Derived from the Arknights: Endfield Wiki (endfield.wiki.gg) by its contributors. This data is shared under the same license.",
-  "fetched": "2026-12-07"
+  "fetched": "2026-12-15"
  },
- "fetched": "2026-12-07",
+ "fetched": "2026-12-15",
  "daily": {
   "url": "https://endfield.wiki.gg/wiki/Operational_Manual#Daily",
   "rewards": {
@@ -1160,15 +1160,6 @@
      "how": "region"
     },
     {
-     "name": "Miscellanies on Rampage",
-     "type": "Exploration Mission",
-     "url": "https://endfield.wiki.gg/wiki/Miscellanies_on_Rampage",
-     "rewards": {
-      "Oroberyl": 75
-     },
-     "how": "launch"
-    },
-    {
      "name": "Farming Automation",
      "type": "Exploration Mission",
      "url": "https://endfield.wiki.gg/wiki/Farming_Automation",
@@ -1392,15 +1383,6 @@
       "Oroberyl": 600
      },
      "how": "region"
-    },
-    {
-     "name": "Post Destination",
-     "type": "Exploration Mission",
-     "url": "https://endfield.wiki.gg/wiki/Post_Destination",
-     "rewards": {
-      "Oroberyl": 75
-     },
-     "how": "launch"
     },
     {
      "name": "The Ashen Past",
@@ -2313,6 +2295,24 @@
       "Origeometry": 3
      },
      "how": "story"
+    },
+    {
+     "name": "Miscellanies on Rampage",
+     "type": "Exploration Mission",
+     "url": "https://endfield.wiki.gg/wiki/Miscellanies_on_Rampage",
+     "rewards": {
+      "Oroberyl": 75
+     },
+     "how": "region"
+    },
+    {
+     "name": "Post Destination",
+     "type": "Exploration Mission",
+     "url": "https://endfield.wiki.gg/wiki/Post_Destination",
+     "rewards": {
+      "Oroberyl": 75
+     },
+     "how": "region"
     }
    ],
    "Meeting You in the World o'Shrooms": [

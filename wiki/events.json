@@ -5,9 +5,9 @@
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
   "note": "Derived from the Arknights: Endfield Wiki (endfield.wiki.gg) by its contributors. This data is shared under the same license.",
-  "fetched": "2026-12-07"
+  "fetched": "2026-12-15"
  },
- "fetched": "2026-12-07",
+ "fetched": "2026-12-15",
  "events": {
   "1": {
    "name": "Gently Flows Qingbo",
@@ -10626,7 +10626,7 @@
        ]
       },
       {
-       "label": "Supplies Production V: Produce [Lucidolite] x500",
+       "label": "Supplies Production V: Produce &#91;Lucidolite&#93; x500",
        "rewards": [
         [
          "Oroberyl",
@@ -11013,127 +11013,57 @@
     "americas": "2026-12-09T09:00:00Z"
    },
    "totals": {
-    "T-Creds": 90000,
+    "T-Creds": 100000,
     "Oroberyl": 1200,
+    "Protohedron": 32,
     "Arms INSP Set": 30,
-    "Protohedron": 24,
-    "Advanced Cognitive Carrier": 15,
-    "Advanced Progression Selection Crate Ⅱ": 10,
-    "Protoset": 6,
-    "Heavy Cast Die": 6
+    "Advanced Cognitive Carrier": 16,
+    "Advanced Progression Selection Crate Ⅱ": 10
    },
    "groups": [
     {
      "title": "Missions & Rewards",
      "rows": [
       {
-       "label": "Complete \"Critters That Dig\" in Normal mode",
+       "label": "In \"Despot Weaponized\", complete \"Nefarious Revealed: Triaggelos I\"",
        "rewards": [
         [
          "Oroberyl",
-         150
+         200
         ],
         [
          "Advanced Cognitive Carrier",
-         5
+         8
         ],
         [
          "Arms INSP Set",
-         10
+         15
         ]
        ]
       },
       {
-       "label": "Complete \"Shadows That Bind\" in Normal mode",
+       "label": "In \"Despot Weaponized\", complete \"Nefarious Revealed: Triaggelos III\"",
        "rewards": [
         [
          "Oroberyl",
-         150
-        ],
-        [
-         "Advanced Cognitive Carrier",
-         5
-        ],
-        [
-         "Arms INSP Set",
-         10
-        ]
-       ]
-      },
-      {
-       "label": "Complete \"Woodcrafts That Link\" in Normal mode",
-       "rewards": [
-        [
-         "Oroberyl",
-         150
-        ],
-        [
-         "Advanced Cognitive Carrier",
-         5
-        ],
-        [
-         "Arms INSP Set",
-         10
-        ]
-       ]
-      },
-      {
-       "label": "Complete \"Hatred That Sprawls\" in Normal mode",
-       "rewards": [
-        [
-         "Oroberyl",
-         150
-        ],
-        [
-         "Protoset",
-         6
+         200
         ],
         [
          "T-Creds",
-         30000
-        ]
-       ]
-      },
-      {
-       "label": "Challenge any \"Murmurs of the Deep Forest\" stages 4 times",
-       "rewards": [
-        [
-         "Oroberyl",
-         150
-        ],
-        [
-         "Heavy Cast Die",
-         6
-        ],
-        [
-         "T-Creds",
-         30000
-        ]
-       ]
-      },
-      {
-       "label": "Challenge any \"Murmurs of the Deep Forest\" stage in Agony Mode 1 time",
-       "rewards": [
-        [
-         "Oroberyl",
-         150
+         50000
         ],
         [
          "Protohedron",
          8
-        ],
-        [
-         "T-Creds",
-         30000
         ]
        ]
       },
       {
-       "label": "Deal a total of 1M DMG to enemies in stages",
+       "label": "In \"Despot Weaponized\", deal a total of 1M DMG to Triaggelos",
        "rewards": [
         [
          "Oroberyl",
-         150
+         200
         ],
         [
          "Advanced Progression Selection Crate Ⅱ",
@@ -11146,11 +11076,45 @@
        ]
       },
       {
-       "label": "Challenge any stages 4 times",
+       "label": "In \"Despot Weaponized\", complete \"Nefarious Revealed: Nefarith I\"",
        "rewards": [
         [
          "Oroberyl",
-         150
+         200
+        ],
+        [
+         "Advanced Cognitive Carrier",
+         8
+        ],
+        [
+         "Arms INSP Set",
+         15
+        ]
+       ]
+      },
+      {
+       "label": "In \"Despot Weaponized\", complete \"Nefarious Revealed: Nefarith III\"",
+       "rewards": [
+        [
+         "Oroberyl",
+         200
+        ],
+        [
+         "T-Creds",
+         50000
+        ],
+        [
+         "Protohedron",
+         8
+        ]
+       ]
+      },
+      {
+       "label": "In \"Despot Weaponized\", deal a total of 1M DMG to Nefarith",
+       "rewards": [
+        [
+         "Oroberyl",
+         200
         ],
         [
          "Advanced Progression Selection Crate Ⅱ",
@@ -11171,8 +11135,8 @@
    "page": "Sanity Supply",
    "url": "https://endfield.wiki.gg/wiki/Sanity_Supply",
    "end": {
-    "asia": "2026-11-24T19:59:00Z",
-    "americas": "2026-11-24T21:59:00Z"
+    "asia": "2026-12-15T19:59:00Z",
+    "americas": "2026-12-16T08:59:00Z"
    },
    "totals": {
     "Sanity Usage Permit": 8,
@@ -11269,8 +11233,8 @@
    "page": "Sanity Supply",
    "url": "https://endfield.wiki.gg/wiki/Sanity_Supply",
    "end": {
-    "asia": "2026-11-24T19:59:00Z",
-    "americas": "2026-11-24T21:59:00Z"
+    "asia": "2026-12-15T19:59:00Z",
+    "americas": "2026-12-16T08:59:00Z"
    },
    "totals": {
     "Sanity Usage Permit": 8,
@@ -11327,6 +11291,10 @@
    "name": "Workers' Guards: Roll Call",
    "page": "Workers' Guards: Roll Call",
    "url": "https://endfield.wiki.gg/wiki/Workers'_Guards%3A_Roll_Call",
+   "end": {
+    "asia": "2027-01-06T22:00:00Z",
+    "americas": "2027-01-06T22:00:00Z"
+   },
    "unique": [
     "Mimino's Token"
    ],

@@ -4,7 +4,7 @@
   "url": "https://endfield.wiki.gg",
   "license": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "fetched": "2026-12-07"
+  "fetched": "2026-12-15"
  },
  "medals": [
   {
@@ -1995,8 +1995,8 @@
    "reforge": [],
    "trim": "Complete 5 Routine Maintenance supplies",
    "images": {
-    "base": "game:medalicon/achv_fac_wonder_build_lv02",
-    "trim": "game:medalicon/achv_fac_wonder_build_lv02_plating"
+    "base": "https://endfield.wiki.gg/images/Medal-%22Our_Lives_Rebuilt%22.png",
+    "trim": "https://endfield.wiki.gg/images/Medal-%22Our_Lives_Rebuilt%22_Trimmed.png"
    }
   },
   {
