@@ -980,10 +980,11 @@
         "asia": "2026-12-16T12:00:00+08:00"
       },
       "end": null,
-      "availability": "Dec. 16, 2026 at 12:00 (server time) – Before version update and maintenance",
+      "availability": "Dec. 16, 2026 at 12:00 (server time) - Before version update and maintenance",
       "art": "https://raw.githubusercontent.com/ram-prices/ef-assets/main/headhunting/rossi.webp",
       "posts": [
-        "0740"
+        "0740",
+        "0733"
       ],
       "notes": [
         "Ends at the next version update (not announced yet)"
@@ -1002,10 +1003,11 @@
         "asia": "2026-12-16T12:00:00+08:00"
       },
       "end": null,
-      "availability": "Dec. 16, 2026 at 12:00 (server time) – Before version update and maintenance",
+      "availability": "Dec. 16, 2026 at 12:00 (server time) - Before version update and maintenance",
       "art": "https://raw.githubusercontent.com/ram-prices/ef-assets/main/issues/lupine-scarlet.webp",
       "posts": [
-        "0740"
+        "0740",
+        "0733"
       ],
       "notes": [
         "Ends at the next version update (not announced yet)"
